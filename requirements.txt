@@ -1,0 +1,17 @@
+langchain
+langchain-text-splitters
+langchain-core
+langchain-community
+langchain-openai
+langserve[all]
+fastapi
+uvicorn
+python-dotenv
+streamlit
+httpx-sse
+bs4
+pymupdf
+chromadb
+faiss-cpu
+arxiv
+wikipedia
